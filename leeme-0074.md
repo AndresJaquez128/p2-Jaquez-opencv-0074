@@ -11,7 +11,7 @@
 
 ---
 ## IMAGEN USADA
-![alt text](imagenes0074/santana0074.png)
+![alt text](imagenes0074/santana0074.jpg)
 ### 1. Leer una imagen con OpenCV 
 ![alt text](image.png)
 ### 2. Mostrar una imagen en pantalla 
